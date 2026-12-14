@@ -51,11 +51,12 @@ nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--navy) 94%
 nav .wrap{display:flex;align-items:center;gap:22px;padding:0 max(5vw,18px);height:60px;max-width:none}
 nav .brand img{height:24px;width:auto;margin-right:8px;vertical-align:-3px}nav .brand{font:italic 500 25px "Cormorant Garamond",serif;color:#fff;text-decoration:none;flex:none}
 nav .scroll{display:flex;gap:20px;white-space:nowrap;margin-left:auto;overflow-x:auto;scrollbar-width:none}nav .scroll a{flex:none}
+nav .langsw{flex:none;display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:36px;padding:0 12px;border:1px solid #DCC99A;border-radius:999px;color:#fff;text-decoration:none;font:500 14px Jost,sans-serif;letter-spacing:.02em}nav .langsw:hover{background:#DCC99A;color:#131E39}nav .langsw:focus-visible{outline:2px solid #fff;outline-offset:2px}
 nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0;align-self:center}nav .scroll a{color:#cfd2df;text-decoration:none;font-size:15px;padding:18px 0}nav .scroll a:hover{color:#e2bb72}
 @media(max-width:900px){nav{position:static}}
 </style>
 <nav><div class="wrap"><a class="brand" href="#top"><img src="quill.png" alt="" width="15" height="24">Polyphony</a><div class="scroll">
-<a href="#why">Why</a><a href="#session">A session</a><a href="#case">The case</a><a href="#voices">Voices</a><a href="#duo">DUO</a><a href="#today">Today</a><a href="#research">Research</a><a class="trynav" href="#try">Try Polyphony</a></div></div></nav>
+<a href="#why">Why</a><a href="#session">A session</a><a href="#case">The case</a><a href="#sentences">Sentences</a><a href="#voices">Voices</a><a href="#duo">DUO</a><a href="#today">Today</a><a href="#research">Research</a><a class="trynav" href="#try">Try Polyphony</a></div><a class="langsw" href="fr.html" hreflang="fr" lang="fr" aria-label="Version française">FR</a></div></nav>
 
 <style>
 .hero{background:var(--navy);color:#ece8dd;padding:clamp(40px,6vw,88px) max(5vw,18px) clamp(36px,5vw,72px);position:relative;overflow:hidden}
@@ -254,6 +255,34 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 </div></section>
 
 <style>
+.sentences{background:var(--navy);color:#ece8dd}.sentences h2,.sentences h3{color:#fff}.sentences .lede{color:#bfc3d4}.sentences .ch{color:#d6ab5e;border-bottom:0!important}.sentences h2::after{background:#d6ab5e!important}
+.sgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:40px}
+.sn{background:#1b2850;border:1px solid #2c3a68;border-radius:8px;padding:clamp(20px,2.6vw,30px);display:flex;flex-direction:column}
+.sn header{display:flex;align-items:baseline;gap:14px;margin-bottom:14px}.snn{font:400 40px/1 "Cormorant Garamond",serif;color:#d6ab5e}.sn h3{font-size:24px}
+.sn dl{margin:0;display:grid;gap:4px}.sn dt{font-size:12px;font-weight:500;color:#DCC99A;margin-top:10px}.sn dd{margin:0;font-size:15px;color:#c9ccda}
+.sn dd.q{font:italic 400 20px/1.35 "Cormorant Garamond",serif;color:#fff}.sn dd.old{color:#bfc3d4}.sn dd.dec{color:#fff;font-weight:500}
+.sn .ok{margin:auto 0 0;padding-top:16px;font-size:13px;color:#a9d3b0}.sn .ok::before{content:"✓ "}
+.snnote{margin-top:28px;font-size:14px;color:#a9adc0;max-width:80ch}
+@media(max-width:760px){.sgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sentences" id="sentences"><div class="wrap">
+<img class="wm" src="quill.png" alt="" width="207" height="320">
+<p class="ch"><span class="num">IV</span><span>The Sentences I Didn’t Sign</span></p>
+<h2>Four real decisions, four ways of intervening</h2>
+<p class="lede">From the Polyphony making-of records of 14 December 2026, in Sylvain Lévy’s words. The freedom to refuse a sentence matters as much as the freedom to recognise that an AI has written something worth keeping.</p>
+<div class="sgrid"><article class="sn"><header><span class="snn">01</span><h3>Changing the question</h3></header>
+<dl><dt>The AI’s proposal</dt><dd class="q old">“Why does the art world, which prides itself on its freedom, its spirit of dissent and its independence of mind, feel such a need to celebrate power?”</dd><dt>The decision</dt><dd class="dec">I changed the question.</dd><dt>Final wording</dt><dd class="q new">“Does the art world measure power because it cannot measure artistic value?”</dd><dt>Why</dt><dd>The original question assumed that the art world celebrated power. I did not have sufficient evidence to establish that. The second question opened a more interesting discussion.</dd></dl>
+<p class="ok">Confidentiality review passed</p></article><article class="sn"><header><span class="snn">02</span><h3>Refusing to make myself the subject</h3></header>
+<dl><dt>The AI’s proposal</dt><dd class="q old">“As a collector…” The draft introduced my personal experience and referred to our collection.</dd><dt>The decision</dt><dd class="dec">I asked for all references to ourselves to be removed.</dd><dt>Final wording</dt><dd class="q new">“By that measure, one of the most generous things a museum can do scores zero. Lend a painting from storage to a regional museum and every visitor is counted elsewhere.”</dd><dt>Why</dt><dd>My original instruction was explicit: “Ne pas parler de nous” (“Don’t talk about us”). No further justification was recorded.</dd></dl>
+<p class="ok">Confidentiality review passed</p></article><article class="sn"><header><span class="snn">03</span><h3>Rejecting an attractive but unrealistic idea</h3></header>
+<dl><dt>The AI’s proposal</dt><dd class="q old">A museum could introduce a page in its annual report entitled “What happened next?”. Visitors would be questioned again a month after their visit to assess its lasting impact.</dd><dt>The decision</dt><dd class="dec">I rejected the entire paragraph.</dd><dt>Final wording</dt><dd class="q new">“By all means count the minutes saved in the queue. Who will count the half-turns lost?”</dd><dt>Why</dt><dd>My exact instruction was “Supprimer pas réaliste” (remove it, unrealistic). The final version kept the question of what museums should measure, without prescribing a survey whose feasibility I doubted.</dd></dl>
+<p class="ok">Confidentiality review passed</p></article><article class="sn"><header><span class="snn">04</span><h3>Accepting a sentence I had not written</h3></header>
+<dl><dt>The AI’s proposal</dt><dd class="q same">“In a world of subjective judgements, a ranking can feel oddly reassuring.”</dd><dt>The decision</dt><dd class="dec">The sentence was retained unchanged.</dd><dt>Final wording</dt><dd class="q new">“In a world of subjective judgements, a ranking can feel oddly reassuring.”</dd><dt>Why</dt><dd>The irony was particularly relevant to me. To improve an editorial questioning the value of rankings, I had just asked an AI to give it a score out of ten.</dd></dl>
+<p class="ok">Confidentiality review passed</p></article></div>
+<p class="snnote">All four entries passed a confidentiality review: no counterpart, auction house, artist, institution or other third party is identified in the extracts. The proposals and decisions come from existing editorial records; the proposal in entry 03 is a documented summary. The final wording is taken from the saved English versions; in entries 02 and 03 it reflects later revisions.</p>
+</div></section>
+
+<style>
 .method .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:40px}
 .method .three div{border-top:1px solid var(--gold);padding-top:14px}.method .three h3{font-size:22px}
 .method .three p{font-size:16px;color:var(--mute);margin:8px 0 0}
@@ -273,7 +302,7 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 @media(max-width:760px){.method .three,.method .choose,.mkstats{grid-template-columns:minmax(0,1fr)}.flow{flex-direction:column;align-items:stretch}.flow .arr{transform:rotate(90deg);align-self:center}.tl2 small{display:none}}
 </style>
 <section class="band method" id="method"><div class="wrap">
-<p class="ch"><span class="num">IV</span><span>The method</span></p>
+<p class="ch"><span class="num">V</span><span>The method</span></p>
 <figure class="pencil"><img src="pencil.jpg" alt="AI-generated image: at a table by a Paris window, a man holds a pencil over a handwritten page while a figure with a machine-like head points at a line. Lettering reads: Polyphony. AI asks the question. You keep the pencil." width="1600" height="910" loading="lazy"><figcaption>AI-generated image, not a photograph of a real meeting.</figcaption></figure>
 <h2>Keeping a text does not mean agreeing with it</h2>
 <p class="lede">The model is the same for everyone. What changes is what it has in front of it when it answers: a machine that learns your habits, not your place.</p>
@@ -329,7 +358,7 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 .vlist .num{font:400 42px/1 "Cormorant Garamond",serif;color:var(--goldt);grid-row:span 3}
 .vlist h3{font-size:25px}.vlist .k{font:italic 400 19px/1.3 "Cormorant Garamond",serif;color:var(--goldt)}.vlist p{margin:6px 0 0;font-size:15px;color:var(--mute)}
 .dialogue{margin-top:48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
-.shot{margin:40px 0 0;background:#fff;border:1px solid var(--line);border-radius:8px;padding:clamp(10px,2vw,24px)}.shot img{display:block;width:100%;height:auto}.shot figcaption{color:#545b75;font-size:14px;text-align:center;margin-top:10px}
+.shot{margin:40px auto 0;max-width:460px;text-align:center}.shot img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 24px 50px -24px rgba(0,0,0,.7)}.shot figcaption{color:#bfc3d4;font-size:14px;margin-top:12px}.shot figcaption a{color:#DCC99A;font-weight:500;display:inline-block;margin-top:4px}
 .phone{margin:0 auto;max-width:320px;background:#05091d;border-radius:36px;padding:12px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}.phone img{display:block;width:100%;height:auto;border-radius:26px}
 .bubble{background:#16245c;border:1px solid #2f3d7a;border-radius:18px 18px 18px 4px;padding:26px 28px;font:italic 400 clamp(24px,2.8vw,32px)/1.25 "Cormorant Garamond",serif;color:#fff}
 .dialogue p{color:var(--mute)}
@@ -339,10 +368,10 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 </style>
 <section class="band voices" id="voices"><div class="wrap">
 <img class="wm" src="quill.png" alt="" width="207" height="320">
-<p class="ch"><span class="num">V</span><span>The voices</span></p>
+<p class="ch"><span class="num">VI</span><span>The voices</span></p>
 <h2>Points of view you call on. None of them decides.</h2>
 <p class="lede">A voice proposes; the author keeps or sets aside what it brings. One at a time. Each command is a numbered app you combine by number, for instance “Apply 1 + 3”.</p>
-<figure class="shot"><img src="screen.jpg" alt="The Polyphony store and screen: each command is a numbered app, installed with one tap, and the screen groups them under Write, Check, Memory and workshop, and Publish and produce" loading="lazy"><figcaption>From the store to the screen: each command is an app that does one thing and installs without changing the others.</figcaption></figure>
+<figure class="shot"><img src="screen31.jpg" alt="The current public Polyphony screen: 31 numbered commands grouped under Write, Check, Memory and workshop, and Publish and produce" width="532" height="845" loading="lazy"><figcaption>The current public Polyphony screen, version 20 November 2026: 31 numbered commands, grouped by colour. <a href="https://claude.ai/artifact/27FHEnLa3yoTdkdU6jgDpM">Open the Polyphony screen</a></figcaption></figure>
 <ul class="vlist" id="vlist"></ul>
 <div class="dialogue">
 <figure class="phone"><img src="dialogue.jpg" alt="The DIALOGUE welcome screen: a voice rebuilt from Sylvain Lévy’s writings says Hello and offers three subjects, then asks what you would like to talk about" loading="lazy"></figure>
@@ -366,7 +395,7 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 @media(max-width:760px){.apart .cols,.habit{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band apart" id="apart"><div class="wrap">
-<p class="ch"><span class="num">VI</span><span>What sets it apart</span></p>
+<p class="ch"><span class="num">VII</span><span>What sets it apart</span></p>
 <h2>For anyone who wants to think with AI without handing over their judgement</h2>
 <p class="crit">“The true success of Polyphony will be reached when users benefit from the full sophistication of the method without needing to know its rules.”<span>Sylvain Lévy</span></p>
 <p class="lede">From students to business leaders. What defines it is not a profession but a need: having an idea to work on, and remaining the author of what you make of it.</p>
@@ -433,7 +462,7 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 </style>
 <section class="band duo" id="duo"><div class="wrap">
 <img class="wm" src="quill.png" alt="" width="207" height="320">
-<p class="ch"><span class="num">VII</span><span>DUO</span></p>
+<p class="ch"><span class="num">VIII</span><span>DUO</span></p>
 <h2>DUO: two voices in counterpoint</h2>
 <p class="lede">The first phase of Polyphony. A wager that two ways of thinking, meeting with the help of a machine, can produce a thought neither would have reached alone. One plus one makes three.</p>
 <svg id="duoviz" viewBox="0 0 1100 230" role="img" aria-label="Two voice lines, Sylvain and Sveva, weave around each other and join into a third line marked DUO, a thought neither had alone"></svg>
@@ -491,11 +520,12 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 .state.on .tag::before{background:var(--gold)}.state.half .tag::before{background:linear-gradient(90deg,var(--gold) 50%,transparent 50%)}
 .state h3{font-size:24px;margin:10px 0 8px}.state p{margin:0;font-size:16px;color:var(--mute)}
 .research{margin-top:44px;padding:clamp(20px,3vw,32px);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:6px;background:var(--paper)}.research h3{font-size:clamp(24px,2.6vw,30px);margin:4px 0 10px}.research p{margin:0}.rdate{font-size:13px;font-weight:500;color:var(--goldt);margin:0}
+.priv{font-size:15px;color:var(--mute);border-left:2px solid var(--gold);padding-left:14px}
 .limits{margin-top:44px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(20px,4vw,56px)}
 @media(max-width:860px){.today .grid,.limits{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band today" id="today"><div class="wrap">
-<p class="ch"><span class="num">VIII</span><span>Today</span></p>
+<p class="ch"><span class="num">IX</span><span>Today</span></p>
 <h2>Where Polyphony stands</h2>
 <p class="cmd"><b>31</b> numbered commands in the current public screen — version 20 November 2026</p>
 <div class="nums">
@@ -514,7 +544,8 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 <div class="limits">
 <h3 style="font-size:clamp(28px,3vw,36px);font-style:italic">Its limits, named</h3>
 <div><p style="margin-top:0">Polyphony runs on a language model. It can be wrong: it can misread a source or miss a text. Its commitments are there to make such errors visible and checkable, not to rule them out. Read the sources again before you publish.</p>
-<p style="color:var(--mute)">What remains to be shown: that people other than its author will keep using it after the novelty wears off, and that the difference will be visible in the resulting text, not just in the method. Your texts stay in your own AI account; nothing is shared with a third party.</p></div>
+<p style="color:var(--mute)">What remains to be shown: that people other than its author will keep using it after the novelty wears off, and that the difference will be visible in the resulting text, not just in the method.</p>
+<p class="priv"><strong>Your texts.</strong> You remain in control of your texts. When you use Polyphony within your own AI account, your content is subject to that provider’s privacy and data policies. Features involving additional AI providers may require sharing selected content with them.</p></div>
 </div>
 </div></section>
 
@@ -523,6 +554,7 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 .try .ch{justify-content:center;color:#DCC99A;border:0}.try h2{color:#fff}.try h2::after{margin-inline:auto;background:#DCC99A!important}
 .try p{margin-inline:auto;color:#c9ccda}.try .ask{font:italic 400 clamp(24px,2.8vw,32px)/1.3 "Cormorant Garamond",serif;color:#fff;margin-top:22px}
 .trybtn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;background:#DCC99A;color:#131E39;font:500 17px Jost,sans-serif;text-decoration:none;margin-top:26px}
+.guide{margin:16px auto 0}.guide a{color:#DCC99A;font-weight:500;display:inline-flex;align-items:center;min-height:44px}
 .trybtn small{font-size:13px;font-weight:400;opacity:.8}.trybtn:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .howto{max-width:60ch;margin:22px auto 0;text-align:left;background:#1b2850;border:1px solid #2c3a68;border-radius:8px;padding:18px 22px;font-size:15px}
 .howto p{margin:0 0 8px;color:#c9ccda}.howto p:last-child{margin:0}.howto b{color:#fff;font-weight:500}
@@ -537,7 +569,8 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 <p><b>Before you click.</b> The public Polyphony screen can be viewed without signing in, but beginning a Claude conversation may require an Anthropic account.</p>
 <p><b>How to start.</b> Choose Try out, copy the instruction, then open a new Claude conversation and paste it with your sentence. Start with something you’re happy to share.</p>
 </div>
-<a class="trybtn" href="https://claude.ai/artifact/V2zrSJEqFSy3SEo7q61BcZ">Try Polyphony in Claude <small>— experimental</small></a>
+<a class="trybtn" href="https://claude.ai/artifact/27FHEnLa3yoTdkdU6jgDpM">Try Polyphony in Claude <small>— experimental</small></a>
+<p class="guide"><a href="Polyphony_User_Guide.pdf">Read the step-by-step guide (PDF, 6 pages)</a></p>
 </div></section>
 
 <style>
@@ -550,7 +583,7 @@ footer a{color:#e2bb72}footer small{display:block;margin-top:26px;font-size:13px
 <footer>
 <img src="logo-full.png" alt="Polyphony by DSLcollection" class="flogo">
 <p class="big">Could my conversations with artificial intelligence change the way I think, even after those conversations have ended?</p>
-<div class="links"><a href="https://claude.ai/artifact/V2zrSJEqFSy3SEo7q61BcZ">The Polyphony screen</a><a href="https://www.linkedin.com/in/dslcollection">linkedin.com/in/dslcollection</a><a href="https://dslcollection.net">dslcollection.net</a></div>
+<div class="links"><a href="https://claude.ai/artifact/27FHEnLa3yoTdkdU6jgDpM">The Polyphony screen</a><a href="https://www.linkedin.com/in/dslcollection">linkedin.com/in/dslcollection</a><a href="https://dslcollection.net">dslcollection.net</a></div>
 <small>Polyphony© · Created by Sylvain Lévy · © 2026 DSLcollection · All rights reserved</small>
 </footer>
 
