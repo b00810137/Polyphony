@@ -55,7 +55,7 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 @media(max-width:900px){nav{position:static}}
 </style>
 <nav><div class="wrap"><a class="brand" href="#top"><img src="quill.png" alt="" width="15" height="24">Polyphony</a><div class="scroll">
-<a href="#why">Why</a><a href="#session">A session</a><a href="#case">The case</a><a href="#voices">Voices</a><a href="#duo">DUO</a><a href="#today">Today</a><a class="trynav" href="#try">Try Polyphony</a></div></div></nav>
+<a href="#why">Why</a><a href="#session">A session</a><a href="#case">The case</a><a href="#voices">Voices</a><a href="#duo">DUO</a><a href="#today">Today</a><a href="#research">Research</a><a class="trynav" href="#try">Try Polyphony</a></div></div></nav>
 
 <style>
 .hero{background:var(--navy);color:#ece8dd;padding:clamp(40px,6vw,88px) max(5vw,18px) clamp(36px,5vw,72px);position:relative;overflow:hidden}
@@ -74,6 +74,7 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 .encq{margin:0;font-size:16px;color:#d6ab5e}
 .encs{margin:12px auto 4px;font:italic 400 clamp(28px,4vw,40px)/1.15 "Cormorant Garamond",serif;color:#fff;max-width:none}
 .encs del{color:#8f94ab}.encs ins{text-decoration:none;color:#e2bb72}
+.who{margin:14px 0 0;font-size:13px;font-weight:500;color:#a9adc0}.v2{margin:18px auto 0;max-width:30em;background:#22305e;border:1px solid #34437a;border-radius:16px 16px 16px 4px;padding:14px 18px;text-align:left}.v2 .who{margin:0 0 4px;color:#d6ab5e}.v2 q{font:italic 400 22px/1.3 "Cormorant Garamond",serif;color:#fff;quotes:"“" "”"}
 .encx{margin:0 auto 18px;font-size:13px;color:#a9adc0}
 .encb{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 .encb button,.encr button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #c9a35f;background:transparent;color:#fff;font:500 15px Jost,sans-serif;cursor:pointer}
@@ -85,6 +86,7 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 .encr .rev{font:italic 400 22px/1.35 "Cormorant Garamond",serif;color:#fff}
 .encr a{color:#e2bb72}
 .skip{display:inline-block;margin-top:18px;color:#bfc3d4;font-size:14px}
+.mission{font:italic 400 clamp(26px,3.4vw,40px)/1.2 "Cormorant Garamond",serif;color:#fff;max-width:26ch;margin:22px auto 0;text-wrap:balance}
 .hero blockquote{margin:6px 0 0;font:italic 400 19px/1.4 "Cormorant Garamond",serif;color:#bfc3d4}
 </style>
 <header class="hero" id="top"><div class="wrap">
@@ -95,12 +97,14 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 
 <div class="enc" id="enc" aria-live="polite">
 <p class="encq">One sentence is enough. Would you sign this sentence?</p>
+<p class="who">Visitor</p>
 <p class="encs" id="encs">“A collection is a portrait of its collector.”</p>
 <p class="encx">An example sentence, for you to judge</p>
 <div class="encb" id="encb"></div>
 <div class="encr" id="encr"></div>
 <a class="skip" href="#why">Skip to the site</a>
 </div>
+<p class="mission">Putting the power of artificial intelligence at the service of the development of our own intelligence.</p>
 <svg class="score" id="score" viewBox="0 0 1100 300" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Several voice lines weave across a staff, contradict one another, and resolve on a single point marked: you decide"></svg>
 <div class="cta"><a class="btn" href="#trailer">Watch the trailer</a></div>
 <blockquote>“It has the right to contradict you. You keep the right not to listen.” — Sylvain Lévy</blockquote>
@@ -123,6 +127,8 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 .tl li{position:relative;padding:0 0 22px}.tl li::before{content:"";position:absolute;left:-27px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--gold)}
 .tl b{display:block;font:500 14px Jost,sans-serif;color:var(--goldt)}.tl span{font:italic 400 22px "Cormorant Garamond",serif}
 .pull{font:italic 400 clamp(24px,2.6vw,30px)/1.3 "Cormorant Garamond",serif;text-align:center;border-block:1px solid var(--line);padding:26px 0;margin:40px auto 0;max-width:34ch}
+.keep{font:italic 400 clamp(26px,3vw,34px)/1.25 "Cormorant Garamond",serif;color:var(--ink);border-left:2px solid var(--gold);padding-left:20px;margin:26px 0}
+.more{margin-top:8px}.more summary{cursor:pointer;color:var(--goldt);font-weight:500;min-height:44px;display:flex;align-items:center;width:fit-content}.more summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.more[open] summary{margin-bottom:6px}
 @media(max-width:760px){.why .grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band why" id="why"><div class="wrap">
@@ -131,10 +137,13 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 <div class="grid">
 <div class="body">
 <p>Sometimes a few lines are enough to sense that an idea is worth following. Polyphony lets artificial intelligence help you follow it: it opens leads, brings references together and raises objections. You come in with your own words (a question, a text to rework, a still-vague urge) and discover the method as you work, at your own pace.</p>
-<p>The name speaks of a taste for voices that answer one another. An idea that has never been contradicted has not yet been tested. Once contradicted, you defend it better, or you transform it. Even when several machines agree, you check: unanimity can be wrong too.</p>
-<p>Every claim must be traceable to its source, and what remains uncertain is said. In a text on the record sale of a Monet, a published figure did not survive the calculation, so the text kept the one that could be checked. The rule: invent nothing, not even a flattering memory.</p>
-<p><strong>In a collection, keeping a work is a decision. In a text, so is keeping a sentence.</strong></p>
+<p>The name speaks of a taste for voices that answer one another. An idea that has never been contradicted has not yet been tested. Once contradicted, you defend it better, or you transform it.</p>
+<p>Polyphony grew out of a family’s experience collecting contemporary Chinese art. They choose, question, reconsider and decide what to keep and what to pass on, and Sylvain recognises those same decisions in the way a text is worked on:</p>
+<p class="keep">In a collection, keeping a work is a decision. In a text, so is keeping a sentence.</p>
+<details class="more"><summary>Read more</summary>
+<p>Every claim must be traceable to its source, and what remains uncertain is said. The rule: invent nothing, not even a flattering memory.</p>
 <p>Three pleasures are at stake: the surprise of an unexpected objection, the movement of an idea that shifts, and the pride of a text that remains your own.</p>
+</details>
 </div>
 <div>
 <h3 style="margin-bottom:22px">From an art collection, not a laboratory</h3>
@@ -345,6 +354,11 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 <style>
 .apart{background:#FFFFFF}
 .crit{font:italic 400 clamp(24px,2.8vw,32px)/1.3 "Cormorant Garamond",serif;max-width:40ch;margin:22px 0 0;padding-left:20px;border-left:2px solid var(--gold)}.crit span{display:block;font:500 14px Jost,sans-serif;color:var(--goldt);margin-top:8px}
+.adds{margin-top:32px;background:var(--navy);color:#ece8dd;border-radius:8px;padding:clamp(20px,3vw,34px)}.adds h3{color:#fff}.adds>p{color:#c9ccda;margin:8px 0 0}
+.adds ol{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.adds li{border-top:1px solid #2f3d7a;padding-top:12px}
+.adds li span{display:block;font-size:13px;font-weight:500;color:#DCC99A;margin-bottom:6px}.adds q{font:italic 400 22px/1.3 "Cormorant Garamond",serif;color:#fff;quotes:"“" "”"}.adds li:first-child q{text-decoration:line-through;text-decoration-color:#c98a74}.adds li p{font-size:14px;color:#c9ccda;margin:6px 0 0}
+.go2{display:inline-flex;align-items:center;min-height:44px;margin-top:18px;padding:0 20px;border-radius:999px;background:#DCC99A;color:#131E39;text-decoration:none;font-weight:500}.go2:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media(max-width:760px){.adds ol{grid-template-columns:minmax(0,1fr)}}
 .apart .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:40px}
 .apart .cols h3{font-size:24px;margin-bottom:8px}.apart .cols p{margin:0;color:var(--mute);font-size:16px}
 .apart .cols div{border-top:1px solid var(--gold);padding-top:18px}
@@ -356,7 +370,19 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 <h2>For anyone who wants to think with AI without handing over their judgement</h2>
 <p class="crit">“The true success of Polyphony will be reached when users benefit from the full sophistication of the method without needing to know its rules.”<span>Sylvain Lévy</span></p>
 <p class="lede">From students to business leaders. What defines it is not a profession but a need: having an idea to work on, and remaining the author of what you make of it.</p>
-<p style="margin-top:22px">A general-purpose AI answers a question, tends to agree with whoever is asking, and pulls every voice towards the same middling tone. When everyone uses the same tools, texts start to sound alike. Polyphony does the opposite: it contradicts, it follows a method, and it keeps a record of who decided what.</p>
+<div class="adds">
+<h3>Already using ChatGPT, Claude, Gemini or Mistral? Here is what Polyphony adds.</h3>
+<p>Not a description of the method, but a real decision from One Bidder Fewer:</p>
+<ol>
+<li><span>Draft, version 2</span><q>It will not tell me how many people wanted each work.</q></li>
+<li><span>Making-of</span><p>Seven versions in 48 minutes; eight instructions and five author decisions; eight weaknesses in the machine’s proposals, six corrected on its own, two caught by the author. From the first request at 3.34pm to approval at 4.22pm.</p></li>
+<li><span>Final, version 7</span><q>It does not show how many bidders competed for each lot.</q><p>Narrowed to the competition the sale can actually show: a correction in the reasoning, not in the style.</p></li>
+</ol>
+<a class="go2" href="#case">See the whole case</a>
+</div>
+<details class="more"><summary>Read more</summary>
+<p>A general-purpose AI answers a question, tends to agree with whoever is asking, and pulls every voice towards the same middling tone. When everyone uses the same tools, texts start to sound alike. Polyphony does the opposite: it contradicts, it follows a method, and it keeps a record of who decided what.</p>
+</details>
 <div class="cols">
 <div><h3>The corpus at work</h3><p>Keeping your texts is not enough. Polyphony uses them to connect ideas, spot repetitions and raise questions the author had not seen.</p></div>
 <div><h3>The honest objection</h3><p>The challenger also says when it finds nothing, and what it examined. Its criticism therefore keeps its value.</p></div>
@@ -464,6 +490,7 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 .state .tag::before{content:"";width:10px;height:10px;border-radius:50%;border:1.5px solid var(--gold)}
 .state.on .tag::before{background:var(--gold)}.state.half .tag::before{background:linear-gradient(90deg,var(--gold) 50%,transparent 50%)}
 .state h3{font-size:24px;margin:10px 0 8px}.state p{margin:0;font-size:16px;color:var(--mute)}
+.research{margin-top:44px;padding:clamp(20px,3vw,32px);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:6px;background:var(--paper)}.research h3{font-size:clamp(24px,2.6vw,30px);margin:4px 0 10px}.research p{margin:0}.rdate{font-size:13px;font-weight:500;color:var(--goldt);margin:0}
 .limits{margin-top:44px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(20px,4vw,56px)}
 @media(max-width:860px){.today .grid,.limits{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -478,6 +505,11 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 <div class="state on"><span class="tag">Today</span><h3>The tool, inside Claude</h3><p>The Polyphony screen in twelve languages, with 31 numbered commands in its version of 20 November 2026, and Polyphony Core, a simplified version for any assistant. A text version, to try it in other AI assistants, is sent on request by LinkedIn message.</p></div>
 <div class="state half"><span class="tag">Experimental</span><h3>Professional pathways</h3><p>Screens for lawyers, doctors, students and teachers are in testing. A first test showed a machine from another provider following Polyphony’s written rules without any account or memory: one case, not yet a proof.</p></div>
 <div class="state"><span class="tag">In preparation</span><h3>A standalone app</h3><p>A screen for phone and tablet, simple and open to everyone, with a free foundation and further commands to add like apps. Public availability is targeted for the first quarter of 2027.</p></div>
+</div>
+<div class="research" id="research">
+<p class="rdate">As of December 2026</p>
+<h3>Research in progress: what stays with you when you close the screen?</h3>
+<p>Can thinking with artificial intelligence help us think better without it? This is one of Polyphony’s current research directions. We are exploring whether the questions, contradictions and perspectives encountered through regular use can gradually become part of our own intellectual habits, even when we are working alone. A dedicated feature is currently being developed to explore this hypothesis and assess its effects over time. Its benefits remain to be demonstrated.</p>
 </div>
 <div class="limits">
 <h3 style="font-size:clamp(28px,3vw,36px);font-style:italic">Its limits, named</h3>
@@ -517,7 +549,7 @@ footer a{color:#e2bb72}footer small{display:block;margin-top:26px;font-size:13px
 </style>
 <footer>
 <img src="logo-full.png" alt="Polyphony by DSLcollection" class="flogo">
-<p class="big">Polyphony aims to become a companion for thinking and writing.</p>
+<p class="big">Could my conversations with artificial intelligence change the way I think, even after those conversations have ended?</p>
 <div class="links"><a href="https://claude.ai/artifact/V2zrSJEqFSy3SEo7q61BcZ">The Polyphony screen</a><a href="https://www.linkedin.com/in/dslcollection">linkedin.com/in/dslcollection</a><a href="https://dslcollection.net">dslcollection.net</a></div>
 <small>Polyphony© · Created by Sylvain Lévy · © 2026 DSLcollection · All rights reserved</small>
 </footer>
@@ -549,7 +581,8 @@ const orig='A collection is a portrait of its collector.';let choice=null,edit=o
 const opts=[['sign','I’d sign it'],['change','I’d change a word'],['refuse','I’d refuse it']];
 const drawB=()=>{B.innerHTML=opts.map(o=>`<button type="button" data-c="${o[0]}" aria-pressed="${choice===o[0]}">${o[1]}</button>`).join('')};
 const showS=()=>{S.innerHTML=edit!==orig?`“${esc(edit)}”<br><small style="font-size:16px;font-style:normal;color:#a9adc0">Original: “${esc(orig)}”</small>`:`“${esc(orig)}”`};
-const follow=()=>`<p>Even when a family builds the collection together?</p><div class="row"><button type="button" data-f="keep">Keep my decision</button><button type="button" data-f="re">Reconsider</button><button type="button" data-f="open">Leave it open</button></div>`;
+const voice=q=>`<div class="v2"><p class="who">Second voice</p><q>${q}</q></div>`;
+const follow=(q='Even when a family builds the collection together?')=>voice(q)+`<div class="row"><button type="button" data-f="keep">Keep my decision</button><button type="button" data-f="re">Reconsider</button><button type="button" data-f="open">Leave it open</button></div>`;
 const step1=c=>{choice=c;drawB();let h='';
 if(c==='sign')h=`<p>You’d sign it. Your choice is kept.</p>`;
 if(c==='change')h=`<p>Change what you like. The original stays below.</p><label for="encin" class="encx" style="display:block;margin:10px 0 0">Your version</label><input id="encin" value="${esc(edit)}"><div class="row"><button type="button" data-f="done">Done</button></div>`;
@@ -559,7 +592,7 @@ const reveal=f=>{const lead=f==='open'?'You left the question open. That is a de
 R.innerHTML=`${lead?`<p>${lead}</p>`:''}<p class="rev">The machine can write the sentence. Only you can decide whether you mean it.</p><p>A voice can challenge your words. You can change them, defend them, or leave the question open.</p><div class="row"><a class="btn solid" href="#case">See a real decision</a><button type="button" data-f="re">Start again</button></div>`};
 B.addEventListener('click',e=>{const b=e.target.closest('button');if(b)step1(b.dataset.c)});
 R.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=b.dataset.f;
-if(f==='done'){showS();R.innerHTML=`<p>Your version is shown above, beside the original.</p>`+follow()}
+if(f==='done'){showS();R.innerHTML=`<p>Your version is shown above, beside the original.</p>`+follow(edit!==orig?'What can you say now that you couldn’t say before?':undefined)}
 else if(f==='re'){choice=null;drawB();R.innerHTML='<p>Choose again. Your earlier wording is still there if you changed it.</p>'}
 else reveal(f)});
 drawB();showS();}
