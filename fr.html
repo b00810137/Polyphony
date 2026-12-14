@@ -87,7 +87,10 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 .encr .rev{font:italic 400 22px/1.35 "Cormorant Garamond",serif;color:#fff}
 .encr a{color:#e2bb72}
 .skip{display:inline-block;margin-top:18px;color:#bfc3d4;font-size:14px}
-.mission{font:italic 400 clamp(26px,3.4vw,40px)/1.2 "Cormorant Garamond",serif;color:#fff;max-width:26ch;margin:22px auto 0;text-wrap:balance}
+.whyp{max-width:680px;margin:30px auto 0;color:#dcd8cc}.whyp p{margin:10px auto;max-width:none;font-size:17px}
+.whyh{font-size:clamp(30px,3.6vw,42px);color:#fff}.whyh::after{display:none}
+.whyp ul{list-style:none;padding:0;margin:16px 0}.whyp li{font:italic 400 clamp(21px,2.4vw,27px)/1.3 "Cormorant Garamond",serif;color:#fff;padding:6px 0}
+.mission{font:italic 400 clamp(24px,3vw,34px)/1.2 "Cormorant Garamond",serif;color:#DCC99A!important;max-width:28ch!important;margin:22px auto 0!important;text-wrap:balance}
 .hero blockquote{margin:6px 0 0;font:italic 400 19px/1.4 "Cormorant Garamond",serif;color:#bfc3d4}
 </style>
 <header class="hero" id="top"><div class="wrap">
@@ -105,7 +108,13 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 <div class="encr" id="encr"></div>
 <a class="skip" href="#why">Passer au site</a>
 </div>
-<p class="mission">Mettre la puissance de l’intelligence artificielle au service du développement de notre propre intelligence.</p>
+<div class="whyp">
+<h2 class="whyh">Pourquoi choisir Polyphony ?</h2>
+<p>Vous avez déjà accès à l’intelligence artificielle.</p>
+<ul><li>Mais qui met vos convictions à l’épreuve ?</li><li>Qui se souvient de la raison pour laquelle vous avez changé d’avis ?</li><li>Qui vous aide à reconnaître qu’une phrase bien écrite n’exprime plus ce que vous pensez ?</li></ul>
+<p>Polyphony réunit plusieurs intelligences, préserve leurs désaccords et vous laisse maître de chaque décision.</p>
+<p class="mission">Son ambition est de mettre la puissance de l’intelligence artificielle au service de votre propre intelligence.</p>
+</div>
 <svg class="score" id="score" viewBox="0 0 1100 300" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Plusieurs lignes de voix se croisent sur une portée, se contredisent et se résolvent en un seul point marqué : vous décidez"></svg>
 <div class="cta"><a class="btn" href="#trailer">Voir la bande-annonce</a></div>
 <blockquote>« Elle a le droit de vous contredire. Vous gardez le droit de ne pas l’écouter. » — Sylvain Lévy</blockquote>
@@ -361,7 +370,7 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 .shot{margin:40px auto 0;max-width:460px;text-align:center}.shot img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 24px 50px -24px rgba(0,0,0,.7)}.shot figcaption{color:#bfc3d4;font-size:14px;margin-top:12px}.shot figcaption a{color:#DCC99A;font-weight:500;display:inline-block;margin-top:4px}
 .phone{margin:0 auto;max-width:320px;background:#05091d;border-radius:36px;padding:12px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}.phone img{display:block;width:100%;height:auto;border-radius:26px}
 .bubble{background:#16245c;border:1px solid #2f3d7a;border-radius:18px 18px 18px 4px;padding:26px 28px;font:italic 400 clamp(24px,2.8vw,32px)/1.25 "Cormorant Garamond",serif;color:#fff}
-.dialogue p{color:var(--mute)}
+.dialogue p{color:var(--mute)}.dlg{display:inline-flex;align-items:center;min-height:46px;margin-top:10px;padding:0 22px;border-radius:999px;background:#DCC99A;color:#131E39;text-decoration:none;font-weight:500}.dlg:focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media(max-width:760px){.dialogue{grid-template-columns:minmax(0,1fr)}}
 .voices{background:var(--navy);color:#ece8dd}.voices h2,.voices h3{color:#fff}.voices .lede,.voices .dialogue p{color:#bfc3d4}.voices .ch{color:#d6ab5e;border-bottom-color:#2a3670}
 .voices .vlist{background:#2a3670;border-color:#2a3670}.voices .vlist li{background:var(--navy)}.voices .vlist .num,.voices .vlist .k{color:#d6ab5e}.voices .vlist p{color:#c3c7d6}.voices .shot{border-color:transparent}
@@ -371,12 +380,13 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 <p class="ch"><span class="num">VI</span><span>Les voix</span></p>
 <h2>Des points de vue que l’on convoque. Aucun ne décide.</h2>
 <p class="lede">Une voix propose ; l’auteur garde ou écarte ce qu’elle apporte. Une à la fois. Chaque commande est une application numérotée que l’on combine par son numéro, par exemple « Apply 1 + 3 ».</p>
-<figure class="shot"><img src="screen31.jpg" alt="L’écran public actuel de Polyphony : 31 commandes numérotées, regroupées sous Write, Check, Memory and workshop et Publish and produce" width="532" height="845" loading="lazy"><figcaption>L’écran public actuel de Polyphony, version du 20 novembre 2026 : 31 commandes numérotées, regroupées par couleur. <a href="https://claude.ai/artifact/27FHEnLa3yoTdkdU6jgDpM">Ouvrir l’écran Polyphony</a></figcaption></figure>
+<figure class="shot"><img src="screen31.jpg" alt="L’écran public actuel de Polyphony : 31 commandes numérotées, regroupées sous Write, Check, Memory and workshop et Publish and produce" width="532" height="845" loading="lazy"><figcaption>L’écran public actuel de Polyphony, version du 20 novembre 2026 : 31 commandes numérotées, regroupées par couleur. <a href="https://claude.ai/artifact/27FHEnLa3yoTdkdU6jgDpM">Ouvrir l’écran Polyphony sur Claude</a></figcaption></figure>
 <ul class="vlist" id="vlist"></ul>
 <div class="dialogue">
 <figure class="phone"><img src="dialogue.jpg" alt="L’écran d’accueil de DIALOGUE : une voix reconstituée à partir des écrits de Sylvain Lévy dit bonjour, propose trois sujets, puis demande de quoi vous aimeriez parler" loading="lazy"></figure>
 <div><h3>Converser avec la pensée d’un auteur</h3>
-<p>DIALOGUE ouvre une conversation, par écrit ou à voix haute, avec une voix reconstituée à partir des écrits publiés d’un auteur. Elle se présente comme telle, propose jusqu’à trois sujets tirés de ces écrits, puis vous laisse choisir. Rien de ce qui se dit dans l’échange ne devient une déclaration de l’auteur, et une voix n’est reconstituée qu’avec son consentement.</p></div>
+<p>DIALOGUE ouvre une conversation, par écrit ou à voix haute, avec une voix reconstituée à partir des écrits publiés d’un auteur. Elle se présente comme telle, propose jusqu’à trois sujets tirés de ces écrits, puis vous laisse choisir. Rien de ce qui se dit dans l’échange ne devient une déclaration de l’auteur, et une voix n’est reconstituée qu’avec son consentement.</p>
+<a class="dlg" href="https://polyphony-dialogue.novelolm64.chatgpt.site/?version=57">Converser avec la voix de DIALOGUE →</a></div>
 </div>
 </div></section>
 
@@ -566,10 +576,11 @@ nav .scroll a.trynav{color:#DCC99A;border-bottom:1px solid #DCC99A;padding:4px 0
 <p class="ask">« Qui pourrait voir les choses autrement, et pourquoi ? »</p>
 <p>Vous changerez peut-être un mot. Vous le garderez peut-être, en découvrant pourquoi il compte pour vous.</p>
 <div class="howto">
-<p><b>Avant de cliquer.</b> L’écran public de Polyphony peut être consulté sans connexion, mais commencer une conversation avec Claude peut nécessiter un compte Anthropic.</p>
-<p><b>Pour commencer.</b> Choisissez « Try out », copiez l’instruction, puis ouvrez une nouvelle conversation avec Claude et collez-la avec votre phrase. Commencez par quelque chose que vous êtes prêt à partager.</p>
+<p><b>Avant de cliquer.</b> Cette version d’essai ne nécessite aucun compte. Vos messages et le contexte récent sont transmis à OpenAI, et « Chercher » utilise le Web : évitez les informations confidentielles. Recharger la page efface l’échange.</p>
+<p><b>Pour commencer.</b> Choisissez ce que vous souhaitez faire (Écrire, Réfléchir, Dialoguer ou Chercher) et, si vous le voulez, une commande. Tapez une phrase ou collez un brouillon, puis appuyez sur « Envoyer ». La réponse s’affiche sur la même page.</p>
 </div>
-<a class="trybtn" href="https://claude.ai/artifact/27FHEnLa3yoTdkdU6jgDpM">Essayer Polyphony dans Claude <small>— expérimental</small></a>
+<a class="trybtn" href="https://public-html-page-pilote.up.railway.app/polyphony">Essayer Polyphony <small>— version d’essai, expérimentale</small></a>
+<p class="guide" style="margin-top:6px"><a href="https://claude.ai/artifact/27FHEnLa3yoTdkdU6jgDpM">Vous préférez Claude ? Utilisez l’écran Polyphony sur Claude</a></p>
 <p class="guide"><a href="Polyphony_Guide_utilisateur.pdf">Lire le guide pas à pas (PDF, 6 pages)</a></p>
 </div></section>
 
@@ -583,7 +594,7 @@ footer a{color:#e2bb72}footer small{display:block;margin-top:26px;font-size:13px
 <footer>
 <img src="logo-full.png" alt="Polyphony par DSLcollection" class="flogo">
 <p class="big">Mes conversations avec l’intelligence artificielle pourraient-elles changer ma façon de penser, même une fois ces conversations terminées ?</p>
-<div class="links"><a href="https://claude.ai/artifact/27FHEnLa3yoTdkdU6jgDpM">L’écran Polyphony</a><a href="https://www.linkedin.com/in/dslcollection">linkedin.com/in/dslcollection</a><a href="https://dslcollection.net">dslcollection.net</a></div>
+<div class="links"><a href="https://public-html-page-pilote.up.railway.app/polyphony">Essayer Polyphony</a><a href="https://www.linkedin.com/in/dslcollection">linkedin.com/in/dslcollection</a><a href="https://dslcollection.net">dslcollection.net</a></div>
 <small>Polyphony© · Créé par Sylvain Lévy · © 2026 DSLcollection · Tous droits réservés</small>
 </footer>
 
